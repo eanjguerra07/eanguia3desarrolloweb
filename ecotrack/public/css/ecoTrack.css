@@ -1,0 +1,62 @@
+:root{
+    --green: #4CAF50;
+    --muted: #f5f7f9;
+    --text: #222;
+  }
+  body {
+    font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background: var(--muted);
+    color: var(--text);
+    padding-bottom: 60px;
+  }
+  header{
+    background: linear-gradient(90deg, var(--green), #2e9c57);
+    color: #fff;
+    padding: 28px 0;
+    margin-bottom: 28px;
+  }
+  header .nav a { color: rgba(255,255,255,0.95); margin-right: 18px; }
+  .card-section{
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    background: #fff;
+    padding: 28px;
+    margin-bottom: 24px;
+  }
+  footer {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    background: #fff;
+    border-top: 1px solid #e6e9ee;
+    padding: 10px 0;
+    text-align: center;
+  }
+  .btn-eco {
+    background: var(--green);
+    color: #fff;
+    border: 0;
+  }
+  .btn-eco:hover { opacity: .95; }
+  .card-section {
+border-radius: 12px;
+box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+background: #fff;
+padding: 28px;
+margin-bottom: 24px;
+height: 100%;               /* Asegura que ambos tengan la misma altura */
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+}
+
+#progreso {
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+
+#progreso canvas {
+width: 100% !important;
+height: 300px !important;   /* Altura igual al formulario */
+margin-bottom: 10px;
+}
